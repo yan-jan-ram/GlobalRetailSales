@@ -339,7 +339,7 @@ A Tableau Set was created to identify the top 10 customers based on total sales.
 | By Field | Total Sales CF |
 | Aggregation | Custom |
 
-![Top 10 Customers Set](Screenshots/Top10CustomersSet.png)
+![Top 10 Customers Set](Screenshots/Top 10 Customers Set.png)
 
 **Top 10 Customer Sales CF**
 
@@ -376,7 +376,7 @@ The Tableau workbook contains three main dashboards.
 
 ### 1. Sales Overview
 
-![Sales Overview](Screenshots/SalesOverview.png)
+![Sales Overview](Screenshots/OverviewDashboard.png)
 
 #### Shows overall sales and profitability:
 
